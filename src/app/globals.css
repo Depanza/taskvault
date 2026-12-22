@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+.field { @apply w-full min-w-0 rounded-md border border-slate-700 bg-slate-900 px-3 py-2 text-slate-100 outline-none focus:border-emerald-500; }
+.btn { @apply rounded-md bg-emerald-500 px-4 py-2 font-semibold text-slate-950 hover:bg-emerald-400 disabled:opacity-50; }
+.ghost { @apply rounded-md border border-slate-700 px-3 py-2 text-sm hover:bg-slate-800 disabled:opacity-40; }
